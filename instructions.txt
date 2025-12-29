@@ -1,0 +1,12 @@
+This is a repository that can be easily copied on your system, it can be added locally and then enjoyed like a normal extension
+
+STEPS TO INSTALL AND USE THE EXTENSION:
+1. If you're reading this on GitHub, clone the repository on your system.
+    PS: Make sure you have git installed and configured
+2. Go to either Brave/Chrome (I chose these as they are much more famous than any other browser) and search in the search bar, the following:
+    FOR CHROME
+        chrome://extensions
+    FOR Brave
+        brave://extensions
+3. Toggle the developer mode and then, uplaod the file which you cloned using "Load Unpacked"
+4. Your extension is ready to use!!!
